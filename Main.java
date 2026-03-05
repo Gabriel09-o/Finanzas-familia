@@ -4,4 +4,5 @@ public class Main {
     // Feature saldo
     // Feature menu
     // Feature listar ingresos y gastos
+    // Feature roles familiares
 }
